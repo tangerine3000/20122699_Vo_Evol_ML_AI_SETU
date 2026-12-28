@@ -1,4 +1,4 @@
-# Metabolize Paracetomol: results
+# Metabolize Paracetamol: results
 
 ## Table 1 · Results
 
@@ -6,14 +6,14 @@
 |---|---|
 | Biggest error against the answer sheet | 0.535 |
 | Success test | passed |
-| Training time | 1 s |
+| Training time | 2 s |
 | Model size | 1153 numbers |
-| Example-learner, 64 examples: biggest error | 4.50 |
-| Outside the range: law-learner / example-learner | 0.134 / 23.64 |
+| Example-learner, 64 examples: biggest error | 4.5 |
+| Outside the range: law-learner / example-learner | 0.134 / 23.6 |
 | Smallest model that passes | 321 numbers at 16 bits = 642 bytes |
 | Language model (llama3.2:1b, about 1.3 GB): its 3 answers | 3.675, 2.971, 3.501 |
 | Language model: biggest error / spread of its answers | 12.7 / 0.704 |
-| Time per answer: language model / your model | about 96.0698 s / 6.9 µs |
+| Time per answer: language model / your model | about 96.0698 s / 4.5 µs |
 
 ## Table 2 · Checks
 
